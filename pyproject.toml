@@ -1,0 +1,10 @@
+[project]
+name = "fec-lite"
+version = "0.1.0"
+description = "Tiny FEC API wrapper + CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "typer>=0.12"]
+
+[project.scripts]
+fec = "fec_lite.cli:app"
